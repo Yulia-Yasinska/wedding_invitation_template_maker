@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Запрошення на Весілля</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="container">
+        <p class="title">Wedding day</p>
+
+        <h3 class="cursive-name" id="names"></h3>
+        <img id="couple-img" src="" alt="Наречені">
+
+        <p class="cursive">Дорогі наші рідні та друзі!</p>
+        <p>Запрошуємо Вас на наше весілля</p>
+
+        <div>
+            <p class="cursive">Дата:</p>
+            <h3 class="date" id="date" class="date"></h3>
+
+            <div class="section countdown">
+                <span id="countdown" class="countdown"></span>
+            </div>
+
+        </div>
+
+        <div>
+            <p class="cursive">Весільний таймінг</p>
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="time"><span id="ceremony-time"></span></div>
+                    <div>
+                        <div class="event">Церемонія одруження</div>
+                        <div class="desc">Гості збираються разом. Момент, на який ми всі чекали!</div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="time"><span id="banquet-time"></span></div>
+                    <div>
+                        <div class="event">Бенкет</div>
+                        <div class="desc">Переміщаємося до ресторану, де на вас чекатимуть смачні страви, святкова програма та веселощі.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div>
+            <p class="cursive">Місце церемонії:</p>
+            <p class="line" id="ceremony-location"></p>
+        </div>
+        <div>
+            <p class="cursive">Місце бенкету:</p>
+            <p id="banquet-location"></p>
+        </div>
+        <div>
+            <p class="cursive">Присутність:</p>
+            <p class="desc">Будемо вдячні, якщо Ви підтвердите свою присутність за 2 тижні. 
+            З нетерпінням чекаємо на Вас, щоб разом розділити цей чарівний день!</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
